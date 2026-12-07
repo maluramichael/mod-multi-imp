@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=mod-multi-imp)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=mod-multi-imp)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=mod-multi-imp)
 <!-- links:end -->
 
 Lets a warlock have more than one imp (Kanboard ticket #778).
@@ -22,3 +23,5 @@ Config: `conf/mod_multi_imp.conf.dist` (`MultiImp.*`). No SQL.
 Build note: this module is compiled automatically because it lives in `modules/`.
 Function `Addmod_multi_impScripts()` in `src/MultiImp_loader.cpp` is required by the
 generated module loader.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=mod-multi-imp).
